@@ -112,7 +112,7 @@ Each SQL finding was paired with a corresponding visualization to verify and ill
 
 ├── CUSTMER\_CHURNfinal.ipynb   # Full pipeline: data cleaning, SQL analysis, visualizations
 
-└── README.md
+└── Readme telco.md
 
 
 
